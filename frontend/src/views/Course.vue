@@ -379,7 +379,7 @@ function viewCourse(course) {
 async function deleteCourse(course) {
   try {
     await ElMessageBox.confirm(
-      `确定要删除课程「${course.courseName}」吗？',
+      `确定要删除课程「${course.courseName}」吗？`,
       '确认删除',
       {
         confirmButtonText: '确定',

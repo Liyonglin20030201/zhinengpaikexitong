@@ -277,7 +277,7 @@ async function selectCourse(course) {
 async function removeCourse(selection) {
   try {
     await ElMessageBox.confirm(
-      `确定要退选课程「${selection.courseName}」吗？',
+      `确定要退选课程「${selection.courseName}」吗？`,
       '确认退选',
       {
         confirmButtonText: '确定',
